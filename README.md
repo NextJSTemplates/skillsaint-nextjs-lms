@@ -41,3 +41,11 @@ Free lifetime updates with ongoing improvements and enhancements.
 **Detailed Documentation**
 
 Step-by-step setup and customization guides to help you launch and scale efficiently.
+
+
+## Update Logs
+
+Version 1.1.0 - [Nov 16, 2026]
+
+- upgrade dependencies
+- fix `Slot` to merge `className` and child props, and render children instead of `null` for non-element children
